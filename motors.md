@@ -17,9 +17,14 @@ les deux moteurs sont parfois synchrones, mais pas toujours et impossible de des
 - test 2: les deux moteurs alternent entre deux positions à intervalle de une seconde. 
 ```C
 int fakeValues[] = {40,140};
-const int DELAY_TIME = 1000;
 ```
 Même là, cela ne fonctionne pas. Ils restent synchrones par contre dans mes tests, mais s'arrêtent de fonctionner parfois. Puis continuent à nouveau de fonctionner.
+
+J'ai essayé de descendre en dessous de 1s d'intervalle, mais en dessous de 500ms, ça fait un peu n'importe quoi.
+
+```C
+const int DELAY_TIME = 500;
+```
 
 ### servomoteurs à rotation continue
 
