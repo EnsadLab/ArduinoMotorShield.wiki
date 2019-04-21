@@ -43,3 +43,9 @@ _Feetec FS5103R_
 BREF, brancher UN servomoteur, qu'il soit servo ou continu "fonctionne" plus ou moins, avec les limitations du matériel. Par contre, avec deux, ça commence à foirer. Problème de la libraire arduino? Ou trop de messages? Mais quand on est en mode standalone, aucun message n'est envoyé. Pas assez de courant?
 
 Ca serait intéressant de tester avec le shield PWM. A mon avis, on aura pas ce genre de problèmes. La librairie utilisée est aussi différente.
+
+### Tests standalone - servos et steppers
+Alors les steppers alternent bien à 100ms(en mode vitesse), seul ou quand un autre servomoteur (à rotation continue) est branché. Lorsqu'on rajoute un deuxième servomoteur à rotation continue, ça bloque. Lorsqu'à la place du servo à rotation continue, on met un servo standard, ça bloque. Ca donne vraiment l'impression que la librairie servo utilise des appels bloquant pour les servos standards... étrange.
+
+### Tests GUI - servos et steppers
+Pareil que pour le mode standalone. Juste qu'avec le midi, lorsqu'on slide, les steppers accrochent un peu. Mais dans l'absolu, il faut voir comment on veut les contrôler. Avec quels outils. Car à la place d'envoyer un crescendo de vitesse à toute allure, on pourrait aussi donner une accélération. Possible avec la librairie accel.
