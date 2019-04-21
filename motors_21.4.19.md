@@ -59,5 +59,5 @@ Contrôler les steppers depuis la gui avec le midi fonctionne bien. Les mouvemen
 J'ai fait des tests en standalone côté arduino, mais je conseillerai plutôt de tester les steppers depuis la gui.
 Si on change de mode => dans arduino, il faut changer la valeur du boolean à "true" si on veut utiliser la vitesse:
 ```C
-boolean velocity_mode = false;
+bool velocity_mode = false;
 ```
