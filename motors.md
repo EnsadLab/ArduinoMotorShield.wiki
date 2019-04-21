@@ -15,7 +15,7 @@ int fakeValues[] = {0,70,40,90,100,20,170,50,70,20,180};
 ```
 les deux moteurs sont parfois synchrones, mais pas toujours et impossible de descendre en dessous de 1000ms(1s) entre chaque envoi de commande.
 - test 2: les deux moteurs alternent entre deux positions à intervalle de une seconde. 
-````javascript
+```C
 int fakeValues[] = {40,140};
 ```
 Même là, cela ne fonctionne pas. Ils restent synchrones par contre dans mes tests, mais s'arrêtent de fonctionner parfois. Puis continuent à nouveau de fonctionner.
