@@ -40,6 +40,6 @@ _Feetec FS5103R_
 
 - test 2: mode standalone. Comme ça marchait assez bien avec la gui, j'ai repris le test 3 (plus haut)en mettant 100ms comme intervalle et en fait, ça marche pas du tout. Les servomoteurs alternent bien entre deux vitesses, mais n'arrivent pas du tout à maintenir l'intervalle. Par contre, quand je branche qu'UN servomoteur,ça "marche". Dur cela dit d'arriver à estimer si c'est effectivement du 100ms, mais ça va relativement vite.
 
-BREF, brancher un servomoteur, qu'il soit servo ou continu "fonctionne" plus ou moins, avec les limitations du matériel. Par contre, avec deux, ça commence à foirer. Problème de la libraire arduino? Ou trop de messages? Mais quand on est en mode standalone, aucun message n'est envoyé. Pas assez de courant?
+BREF, brancher UN servomoteur, qu'il soit servo ou continu "fonctionne" plus ou moins, avec les limitations du matériel. Par contre, avec deux, ça commence à foirer. Problème de la libraire arduino? Ou trop de messages? Mais quand on est en mode standalone, aucun message n'est envoyé. Pas assez de courant?
 
 Ca serait intéressant de tester avec le shield PWM. A mon avis, on aura pas ce genre de problèmes. La librairie utilisée est aussi différente.
