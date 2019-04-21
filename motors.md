@@ -18,7 +18,7 @@ les deux moteurs sont parfois synchrones, mais pas toujours et impossible de des
 ```C
 int fakeValues[] = {40,140};
 ```
-Même là, cela ne fonctionne pas. Ils restent synchrones par contre dans mes tests, mais s'arrêtent de fonctionner parfois. Puis continuent à nouveau de fonctionner.
+Même là, cela ne fonctionne pas. Ils restent synchrones, mais s'arrêtent de fonctionner pendant 2-3 secondes, puis continuent à nouveau de fonctionner.
 
 J'ai essayé de descendre en dessous de 1s d'intervalle, mais en dessous de 500ms, ça fait un peu n'importe quoi.
 
