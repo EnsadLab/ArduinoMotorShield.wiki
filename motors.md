@@ -1,5 +1,7 @@
 ## servomotors
 
+Pour rappel, les valeurs pour les servos vont de 0 à 180. (avec la librairie servo de Arduino)
+
 ### servomoteurs standards
 
 _Modelcraft MC-410_
@@ -29,3 +31,7 @@ const int DELAY_TIME = 500;
 ### servomoteurs à rotation continue
 
 _Feetec FS5103R_
+
+- test 1: mode Gui - chez moi, cela a bien fonctionné. J'ai bien bougé les moteurs pendant plusieurs minutes avec le midi, pas de gros soucis en vue. A part que évidemment, c'est pas du tout précis. A noter qu'il faut aussi calibrer "à la main avec un tournevis" la position zéro, donc la valeur 90 pour arduino.
+
+- test 2:
