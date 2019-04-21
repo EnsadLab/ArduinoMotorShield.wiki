@@ -52,3 +52,12 @@ Alors les steppers alternent bien à 100ms(en mode vitesse), seul ou quand un au
 
 ### Tests GUI - servos et steppers
 Pareil que pour le mode standalone. Juste qu'avec le midi, lorsqu'on slide, les steppers accrochent un peu. Mais dans l'absolu, il faut voir comment on veut les contrôler. Avec quels outils. Car à la place d'envoyer un crescendo de vitesse à toute allure, on pourrait aussi donner une accélération. Possible avec la librairie accel.
+
+## steppers
+
+Contrôler les steppers depuis la gui avec le midi fonctionne bien. Les mouvements sont super fluides et précis. Un peu de latence si on force sur le midi.
+J'ai fait des tests en standalone côté arduino, mais je conseillerai plutôt de tester les steppers depuis la gui.
+Si on change de mode => dans arduino, il faut changer la valeur du boolean à "true" si on veut utiliser la vitesse:
+```C
+boolean velocity_mode = false;
+```
