@@ -10,7 +10,7 @@ En mode standalone:
 - test 1: mode random au niveau de la position et au niveau des intervalles entre commandes.
 => tellement random qu'on arrive pas à voir ce qui "marche" pas et ce qui est effectivement "random".
 - test 2: deux servomoteurs qui à intervalle de une seconde veulent atteindre la même position
-```javascript
+```C
 int fakeValues[] = {0,70,40,90,100,20,170,50,70,20,180}; 
 ```
 les deux moteurs sont parfois synchrones, mais pas toujours et impossible de descendre en dessous de 1000ms(1s) entre chaque envoi de commande.
