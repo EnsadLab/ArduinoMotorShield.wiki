@@ -28,19 +28,19 @@ J'ai essayé de descendre en dessous de 1s d'intervalle, mais en dessous de 500m
 const int DELAY_TIME = 500;
 ```
 
-COMMENTAIRES: les tests ont été effectués avec deux servomoteurs en parallèle. Les résultats sont sûrement mieux lorsque un servo est connecté.
+COMMENTAIRES: les tests ont été effectués avec deux servomoteurs en parallèle. 
 
-=> AVEC UN SERVOMOTEUR, ON PEUT ALTERNER AVEC DU 100ms! Pas de soucis. ET EN MODE GUI avec du midi, ça répond bien aussi. Il y a une petite latence parfois si on force à fond sur le midi.
+=> AVEC UN SERVOMOTEUR, c'est complètement autre chose. ON PEUT ALTERNER AVEC DU 100ms. Pas de soucis. ET EN MODE GUI avec du midi, ça répond bien aussi. Il y a une petite latence parfois si on force à fond sur le midi.
 
 ### servomoteurs à rotation continue
 
 _Feetec FS5103R_
 
-- test 1: mode Gui - chez moi, cela a bien fonctionné. J'ai bien bougé les moteurs pendant plusieurs minutes avec le midi, pas de gros soucis en vue. A part que évidemment, c'est pas du tout précis. A noter qu'il faut aussi calibrer "à la main avec un tournevis" la position zéro, donc la valeur 90 pour arduino.
+- test 1(à nouveau avec deux servos): mode Gui - chez moi, cela a bien fonctionné. J'ai bien bougé les moteurs pendant plusieurs minutes avec le midi, pas de gros soucis en vue. A part que évidemment, c'est pas du tout précis. A noter qu'il faut aussi calibrer "à la main avec un tournevis" la position zéro, donc la valeur 90 pour arduino.
 
 - test 2: mode standalone. Comme ça marchait assez bien avec la gui, j'ai repris le test 3 (plus haut)en mettant 100ms comme intervalle et en fait, ça marche pas du tout. Les servomoteurs alternent bien entre deux vitesses, mais n'arrivent pas du tout à maintenir l'intervalle. Par contre, quand je branche qu'UN servomoteur,ça "marche". Dur cela dit d'arriver à estimer si c'est effectivement du 100ms, mais ça va relativement vite.
 
-BREF, brancher UN servomoteur, qu'il soit servo ou continu "fonctionne" plus ou moins, avec les limitations du matériel. Par contre, avec deux, ça commence à foirer. Problème de la libraire arduino? Ou trop de messages? Mais quand on est en mode standalone, aucun message n'est envoyé. Pas assez de courant?
+BREF, brancher UN servomoteur, qu'il soit servo ou continu "fonctionne" plus ou moins, avec les limitations du matériel. Par contre, avec deux, ça commence à foirer, surtout avec les servomoteurs modelcraft que j'ai testé. Avec les feetec, ça allait mieux. Problème de la libraire arduino? Message/fonction bloquant/e? Ou trop de messages? Mais quand on est en mode standalone, aucun message n'est envoyé. Pas assez de courant?
 
 Ca serait intéressant de tester avec le shield PWM. A mon avis, on aura pas ce genre de problèmes. La librairie utilisée est aussi différente.
 
