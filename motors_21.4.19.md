@@ -45,6 +45,9 @@ BREF, brancher UN servomoteur, qu'il soit servo ou continu "fonctionne" plus ou 
 Ca serait intéressant de tester avec le shield PWM. A mon avis, on aura pas ce genre de problèmes. La librairie utilisée est aussi différente.
 
 ### Tests standalone - servos et steppers
+
+_Nema stepper 16HS13-0404S ET stepper SY35ST26-0284A_
+
 Alors les steppers alternent bien à 100ms(en mode vitesse), seul ou quand un autre servomoteur (à rotation continue) est branché. Lorsqu'on rajoute un deuxième servomoteur à rotation continue, ça bloque. Lorsqu'à la place du servo à rotation continue, on met un servo standard, ça bloque. Ca donne vraiment l'impression que la librairie servo utilise des appels bloquant pour les servos standards... étrange.
 
 ### Tests GUI - servos et steppers
