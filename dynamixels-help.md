@@ -4,7 +4,7 @@ http://emanual.robotis.com/docs/en/parts/interface/dynamixel_shield/
 
 You need to quickly see the documentation in order to 
 * correctly switch the switch button to upload your arduino code versus running the motors.
-* how to power the dynamixel motors
+* how to power the dynamixel motors. 1. Whether you use the Arduino’s SMPS connector or the Dynamixel shield’s power input connector, you need to correctly leave or remove the jumper cap. 2. switch the power button. 
 
 ### Forum
 http://en.robotis.com/service/forum.php?
