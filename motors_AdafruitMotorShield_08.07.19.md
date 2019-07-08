@@ -18,3 +18,4 @@ Tests:
 Par contre, suivant ce qu'on fait, il faut s'attendre à un peu de latence.
 * test avec petit servo bleu ET modelcraft (servo standard) MC-410. Alors dès que j'allais au delà de certaines valeurs que le modelcraft n'arrive apparemment pas à gérer, pareil que pour le Fiitech noir à rotation continue, plus rien ne réagissait. => prob de comm ou prob de la carte?
 En respectant les valeurs que modelcraft arrive à supporter, j'ai pu faire tourner via GUI/midi les deux servos, le stepper et les deux DCs. Mais à retester plus longuement quand on aura d'autres servos. J'en ai pas d'autres sous la main en ce moment.
+Ca serait intéressant de voir si les moteurs fiitech noirs que j'utilisent fonctionnent aussi si mal avec la servo shield, car je ne me rappelle pas avoir eu des soucis à l'époque. Et j'utilisais 20 moteurs en même temps.
