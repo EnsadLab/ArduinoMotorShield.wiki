@@ -24,4 +24,4 @@ Et à nouveau un
 ```
 git pull
 ```
-Là, ça devrait normalement être bon. En théorie, tu pourrais même récupérer tes changements, mais pour l'instant o n va faire comme cela. Puis, tu pourrais aussi avoir ta propre branche, si tu fais des changements que l'on veuille guarder sur le serveur. A voir dans un deuxième temps.
+Là, ça devrait normalement être bon. En théorie, tu pourrais même récupérer tes changements, mais pour l'instant on va faire comme cela. Puis, tu pourrais aussi avoir ta propre branche, si tu fais des changements que l'on veuille guarder sur le serveur. A voir dans un deuxième temps.
