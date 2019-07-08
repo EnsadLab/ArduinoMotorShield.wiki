@@ -10,6 +10,8 @@ setup de base:
 * DC(jaune, à moi) ID 6 (M3)
 * DC(jaune, à moi) ID 7 (M4)
 
+L'alim du câble arduino-usb m'a suffi, donc je n'ai pas eu besoin d'alim externe. On a sans doute plus de torque avec une alim externe. Et j'ai mis le capuchon si jamais. Mais à priori, dans ce cas, ça ne devrait pas faire de différence. => A tester.
+
 Tests:
 
 * les trois marchaient bien en parallèle depuis GUI/midi puis j'ai connecté le servo Fiitech à rotation continue FS5103R, et les autres ne marchaient plus. Communication GUI/midi avec arduino ou le problème vient de la carte?
