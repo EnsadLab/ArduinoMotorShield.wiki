@@ -1,3 +1,13 @@
+
+## Résumé
+
+TEST: servos + steppers avec gui minimale et console midi. Utilisation de l'adafruit motor shield.
+
+- il faut tester d'autres servos pour voir à quel point c'est pas très fiable!
+- mais globalement, on a vraiment un problème quand on veut contrôler deux servos en parallèle. Est-ce que la servo shield résoud le problème?
+- avec les steppers, il y a pas de soucis!
+- petite latence cela dit lorsqu'on force sur le midi
+
 ## servomotors
 
 Pour rappel, les valeurs pour les servos vont de 0 à 180. (avec la librairie servo de Arduino)
