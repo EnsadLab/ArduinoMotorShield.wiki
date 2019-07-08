@@ -10,7 +10,7 @@ cd /Users/noro-fpa/Desktop/WORK\ WORK\ WORK/Ensadlab/misbkit/Arduino—MISBKIT/A
 git status
 ```
 Ca t'affichera des informations sur les éventuels fichiers modifiés et etc... Une bonne habitude à prendre. Mais t'as pas besoin de trop t'y attarder non plus.
-* fait un 
+* fais un 
 ```
 git pull
 ```
